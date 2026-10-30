@@ -91,6 +91,7 @@ function Index() {
       </main>
       <Footer />
       <MobileActionBar />
+      <OwlNestPopup />
     </div>
   );
 }
