@@ -12,6 +12,7 @@ import { CtaBanner } from "@/components/site/CtaBanner";
 import { Faq, FAQS } from "@/components/site/Faq";
 import { Footer } from "@/components/site/Footer";
 import { MobileActionBar } from "@/components/site/MobileActionBar";
+import { OwlNestPopup } from "@/components/site/OwlNestPopup";
 
 const TITLE = "A1 Global Financial Consultant | Personal, Business, Home & Car Loans";
 const DESCRIPTION =
@@ -90,6 +91,7 @@ function Index() {
       </main>
       <Footer />
       <MobileActionBar />
+      <OwlNestPopup />
     </div>
   );
 }
