@@ -8,3 +8,5 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+Database schema and policy changes use Lovable Database's Drizzle migration workflow; commit its generated SQL and journal metadata with each change so deployed schema history stays reproducible.
